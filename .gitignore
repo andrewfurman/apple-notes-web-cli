@@ -1,0 +1,15 @@
+# Target and build artifacts
+/cli/target/
+*.rs.bk
+
+# Local sessions, cookies, and env files (never commit!)
+.env
+.env.*
+cookies.txt
+*.cookies
+session.json
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
